@@ -27,7 +27,7 @@ app.get("/", (req, res) => {
         <form method="POST" action="/create">
           <textarea name="content" rows="6" cols="60" required></textarea><br/><br/>
 
-          TTL (seconds): <input type="number" name="ttl_seconds" /><br/><br/>
+          TTL (seconds): <input type="number" min = "20" name="ttl_seconds" /><br/><br/>
           Max Views: <input type="number" name="max_views" /><br/><br/>
 
           <button type="submit">Create Paste</button>
